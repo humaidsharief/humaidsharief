@@ -1,4 +1,4 @@
-*# Hi! 👋 I'm [name]*`
+*Hi! 👋 I'm Humaid*`
 
 *💡 Python developer with an interest in Backend development.*`
 
